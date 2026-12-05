@@ -4,6 +4,10 @@
 
 No build step, no dependencies, no installs — double-click `index.html` (or host it anywhere) and it runs instantly on desktop and mobile.
 
+**[Play Anime Assault: NYC in your browser](https://ruhrbin.site/Anime-Assault-Game/)**
+
+![Anime Assault: NYC start screen: a neon title over a night city skyline with a Start Mission button](.github/preview.webp)
+
 > The anime invaders have flooded the neon streets. You and your best friend are the city's last line of defense. Blast them back to the multiverse!
 
 ---
@@ -23,7 +27,7 @@ No build step, no dependencies, no installs — double-click `index.html` (or ho
 
 ## 🕹️ How to Play
 
-Just open the game — no setup required:
+Play it online at **[ruhrbin.site/Anime-Assault-Game](https://ruhrbin.site/Anime-Assault-Game/)**, or run it yourself with no setup:
 
 1. Clone or download this repository.
 2. Open `index.html` in any modern browser (double-click it, or drag it into a browser window).
@@ -37,7 +41,7 @@ python3 -m http.server 8000
 # then visit http://localhost:8000 in your browser
 ```
 
-You can also enable **GitHub Pages** on this repo (Settings → Pages → deploy from `main`) to play it directly from a public URL.
+To host your own copy, fork the repo and enable **GitHub Pages** (Settings → Pages → deploy from `main`).
 
 ## 🎯 Controls
 
@@ -82,6 +86,10 @@ Anime-Assault-Game/
 ├── index.html   # The entire game — markup, styles, and logic
 └── LICENSE      # MIT license
 ```
+
+## 👤 Author
+
+Made by **Rakib Ul Hasan Rabin** ([ruhrbin.site](https://ruhrbin.site), [@RuHRabin](https://x.com/RuHRabin)). Want a browser game like this? See the [services](https://ruhrbin.site/#services).
 
 ## 📄 License
 
