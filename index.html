@@ -360,7 +360,12 @@ window.addEventListener('keydown', e => {
   if((e.code==='Enter'||e.code==='Space') && S.mode==='start') startGame();
 });
 window.addEventListener('keyup', e => { keys[e.code]=false; });
-window.addEventListener('blur', () => { if(S.mode==='play') togglePause(); });
+window.addEventListener('blur', () => {
+  // a key or button let go in another window sends no event here
+  for(const k in keys) keys[k]=false;
+  mouse.down=false;
+  if(S.mode==='play') togglePause();
+});
 
 canvas.addEventListener('mousemove', e => { mouse.x=e.clientX; mouse.y=e.clientY; });
 canvas.addEventListener('mousedown', e => { if(e.button===0) mouse.down=true; });
